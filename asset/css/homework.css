@@ -1,0 +1,515 @@
+img{
+    max-width: 100%;
+}
+ul li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+
+/* القسم الثاني */
+ .offcanvas-body ul{
+    justify-content: end;
+    align-items: center;
+    gap: 21px;
+ }
+.offcanvas-body .form-select{
+    width: 70px;
+}
+
+.banner{
+    height: 100vh;
+}
+.banner .content-left h3{
+    font-size: 14px;
+}
+
+.banner .content-left h1{
+    color: #181E4B;
+    font-weight: 700;
+}
+
+.banner .content-left p{
+    font-size: 13px;
+    color: #5E6282;
+}
+
+
+
+.banner .plane1 , .banner .plane2 , .banner .decor{
+    position: absolute;
+}
+
+.banner .decor{
+    top:-62px;
+    right: 0;
+    z-index: -1;
+    width: 550px;
+}
+
+.banner .plane1 , .banner .plane2{
+    width: 60px;
+}
+
+.banner .plane1 {
+    top: 9%;
+    right: 35%;
+}
+
+.banner .plane2{
+    top: 15%;
+    right: 8%;
+}
+
+.banner .total-content{
+    gap:40px
+}
+.banner button{
+    background-color: #F1A501;
+    color: #fff;
+    font-size: 12px;
+}
+
+.banner .content-circle{
+    gap:15px
+}
+.banner .play-circle{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color:#DF6951;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.banner .content-circle p{
+    color:#686D77;
+    font-size: 13px;
+}
+
+
+/* --------القسم الثاني------ */
+#section-two , #section-three, #section-four, #section-five, footer{
+    padding: 50px 0;
+}
+
+#section-two{
+    padding-top: 0;
+}
+
+#section-two .title{
+    margin-bottom: 57px;
+}
+
+
+#section-two h5{
+    font-size: 14px;
+}
+
+#section-two .imgs{
+    margin-bottom: 15px;
+}
+
+
+#section-two p{
+    color: #5E6282;
+    font-size: 12px;
+}
+
+#section-two .col-12 div{
+    padding: 10px;
+
+}
+
+#section-two .card-plane{
+    background-color: #fff;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15); 
+    border-radius: 25px;
+    transform: translateY(-20px) scale(1.05);
+}
+
+#section-two .card-container{
+    position: relative;
+    z-index: 2;
+}
+
+#section-two .card-container .img-decor{
+    position: absolute;
+
+    /* ملاحظة كنت حاطة توب و رايت صار يعملو مشاكل بالريسبونسف */
+    bottom: -20px;
+    left: -20px;
+    width: 80px;
+    z-index: -1;
+}
+
+/* لإن في تفاوت بحجم الصور عملنا هيك */
+#section-two .content-img{
+    width: 65px;
+    height: 65px;
+}
+#section-two .content-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+/* ------------القسم الثالث-------- */
+#section-three{
+    position: relative;
+}
+#section-three .title{
+    margin-bottom: 57px;
+}
+
+#section-three .title p{
+    color: #5E6282;
+    font-size: 12px;
+}
+
+#section-three .total-card{
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15); 
+}
+
+#section-three .total-card .content-img{
+    width: 100%;
+    height: 350px;
+}
+
+#section-three .total-card .content-img img{
+    width:100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+#section-three .body{
+    padding: 12px;
+}
+
+#section-three .body .city-cost{
+    display: flex;
+    justify-content: space-between;
+    color: #5E6282;
+    font-size: 15px;
+}
+
+#section-three .body .count-day{
+    display: flex;
+    align-items: start;
+    gap: 5px;
+    font-size: 12px;
+}
+
+#section-three .body .count-day img{
+    width: 17px;
+}
+
+#section-three .body .count-day p{
+    color: #5E6282;
+}
+
+#section-three .decor{
+    position: absolute;
+    right: 55px;
+    bottom: 55px;
+    z-index: -1;
+    opacity: 0.5;
+}
+
+
+/* --------------القسم الرابع----------- */
+#section-four p{
+    color:#5E6282;
+}
+
+#section-four .step-list .step-item{
+    display: flex;
+    align-items: start;
+    gap: 16px;
+    margin-bottom: 15px;
+}
+
+#section-four .step-list .step-item img{
+    width: 40px;
+}
+
+#section-four .step-list .step-item .step-text h5{
+    color: #5E6282;
+    font-size: 14px;
+}
+
+#section-four .step-list .step-item .step-text p{
+    font-size: 13px;
+}
+
+#section-four .total-card{
+    border-radius: 25px;
+    background-color: #fff;
+    box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+}
+
+#section-four .total-card img{
+    border-radius: 25px;
+    margin-bottom: 12px;
+}
+
+#section-four .total-card p{
+    font-size: 14px;
+}
+
+#section-four .total-card .card-floating{
+    position: absolute;
+    right: -37px;
+    top: 47%;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+#section-four .total-card .card-floating .header-card-floating{
+    display: flex;
+    align-items: start;
+    gap: 15px;
+}
+
+#section-four .total-card .card-floating .header-card-floating .text-floating{
+
+}
+
+
+
+
+
+
+/* ---------القسم الخامس-------- */
+
+#section-five .title{
+    margin-bottom: 93px;
+}
+
+#section-five .title p{
+    color: #5E6282;
+}
+
+
+.slide-card{
+    background-color:#fff;
+    padding: 30px;
+
+}
+
+#section-five img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    position: absolute;
+    top: -16px;
+    left: -7px;
+    z-index: 10;
+   
+}
+
+.swiper-pagination-bullet-active {
+    background-color: black;
+}
+
+
+.swiper.mySwiper{
+    position: static;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15); 
+
+
+}
+.swiper.mySwiper .swiper-button-next{
+   top: 63%;
+   right: -45px;
+   transform: translateY(-50%) rotate(90deg); 
+   color:black
+}
+.swiper-button-next:after{
+    font-size: 20px;    
+}
+
+.swiper.mySwiper .swiper-button-prev{
+    top: 48%;
+    left: 103%; /* يمكن تعديل المسافة حسب الرغبة */
+    transform: translateY(-50%) rotate(90deg);
+
+    color:black;
+}
+
+.swiper-button-prev:after, .swiper-rtl .swiper-button-next:after{
+    font-size: 20px;
+}
+
+
+
+/* ---------القسم السادس------ */
+/* #section-six .img-three{
+    width: 120px;
+    height: 70px;
+    background-color: #fff;
+    border-radius: 13px;
+    box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.1);
+} */
+
+/* ----------القسم السابع------- */
+
+#section-seven{
+    padding: 60px 0;
+}
+
+#section-seven .content-seven{
+    background-color:#DFD7F9;
+    padding: 50px;
+    border-radius: 12px;
+    border-top-left-radius: 77px;
+}
+#section-seven .content-seven img{
+    width: 35px;
+    position: absolute;
+    top: -11px;
+    right: -11px;
+}
+
+#section-seven .content-seven h2{
+    margin-bottom: 50px;
+    color:#5E6282;
+}
+
+#section-seven .content-seven .form{
+    gap: 10px;
+
+}
+
+
+#section-seven .content-seven form input{
+    width: 200px;
+}
+
+
+#section-seven .content-seven form button{
+    background-color: #FF7D68;
+    border:none;
+}
+
+/* -----------footer------- */
+footer .col1 img{
+    margin-bottom: 28px;
+    width: 100px;
+}
+
+footer .col1 p{
+    font-size: 14px;
+    color: #5E6282;
+}
+
+footer h5{
+    font-weight: bold;
+    font-size: 17px;
+    margin-bottom: 34px;
+
+}
+
+footer ul{
+    padding-left: 0;
+}
+
+footer ul li{
+  margin-bottom: 13px;
+}
+
+footer ul a{
+    color: #5E6282;
+    font-size: 14px;
+
+}
+
+.social img{
+    width:50px;
+    margin-bottom: 13px;
+}
+
+.footer-bottom p{
+    color:#5E6282;
+    font-size: 13px;
+}
+
+/* --------------moood---------- */
+body.dark{
+    background-color: #181E4B;
+    color:gray;
+    transition: all 0.5s linear;
+}
+/*body.dark الاستهداف هاد أقوى لهيك ما أخدو لما حطيت  */
+body.dark .banner .content-left h1 {
+    color:#fff
+}
+
+
+/* -------------responsive-------- */
+
+@media(max-width:992px){
+   
+    #section-six img{
+        width: 170px;
+    }
+
+}
+
+@media(max-width:768px){
+    #section-three .total-card .content-img{
+    width: 100%;
+    height: 450px;
+}
+    #section-three .total-card{
+        margin-bottom: 35px;
+    }
+
+    /* #section-three .total-card .content-img {
+        height: 250px;
+    } */
+    footer .company , footer .more{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer h5{
+        margin-bottom: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

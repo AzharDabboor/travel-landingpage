@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- -----bootstrap------ -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- ---------fontawsome----- -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- ------------swiper------ -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="asset/css/homework.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="asset/image/Jadoo.png" alt="">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                    aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <img src="asset/image/Jadoo.png" alt="" class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Desitnations</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Hotels</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Flights</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Bookings</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-outline-dark px-4">sign up</a>
+                            </li>
+                            <li>
+                                <select class="form-select bg-transparent border-0" aria-label="Default select example">
+                                    <option selected>En</option>
+                                    <option value="1">Ar</option>
+                                    <option value="2">Fr</option>
+                                </select>
+                            </li>
+                            <li>
+                                 <button type="button" class="btn btn-outline-dark " id="button-mood">
+                                     <i class="fas fa-moon"></i>
+                                 </button>
+
+                            </li>
+    
+                        </ul>
+    
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="banner position-relative d-flex align-items-center text-center text-lg-start">
+            <img src="asset/image/decor/Group.png" class="plane1 d-none d-lg-block" alt="">
+            <img src="asset/image/decor/Group.png" class="plane2 d-none d-lg-block" alt="">
+            <img src="asset/image/decor/Decore (1).png" class="decor d-none d-lg-block" alt="">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="content-left">
+                            <h3 class="mb-3" style="color:#DF6951">Best Destinations around the world</h3>
+                            <h1 class="mb-4">Travel, enjoy<br> and live a new and full life</h1>
+                            <p class="mb-5"> Built Wicket longer admire do barton vanity itself do in it.
+                                Preferred to sportsmen it engrossed listening. Park gate
+                                 sell they west hard for the.
+                            </p>
+
+                            <div class="d-flex align-items-center justify-content-center justify-content-lg-start total-content">
+                                <button type="button" class="btn">Find out more</button>
+                                <div class="content-circle d-flex align-items-center justify-content-center">
+                                    <div class="play-circle">
+                                        <i class="fa-solid fa-play"></i>
+                                    </div>
+                                    <p class="mb-0">play Demo</p>
+                                </div>
+                            </div>
+                        </div>
+    
+                    </div>
+
+                    <div class="col-lg-6 d-none d-lg-flex justify-content-end">
+                        <div class="hero-img">
+                            <img src="asset/image/Traveller 1.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+
+
+    </header> 
+  <!-- -------القسم الثاني--------- -->
+     <section id="section-two">
+        <div class="container">
+            <div class="title text-center">
+                <p>CATEGORY</p>
+                <h2><b>We Offer Best Services</b></h2>
+            </div>
+
+            <div class="row ">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="text-center d-flex flex-column justify-content-center align-items-center">
+                        <div class="content-img">
+                            <img src="asset/image/Group 48.png" alt="" class="imgs">
+                        </div>
+                        <h5>Calculated Weather </h5>
+                        <p>Built Wicket longer admire do barton vanity itself do in it.</p>
+                    </div>
+
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card-container ">
+                        <div class="text-center d-flex flex-column justify-content-center align-items-center card-plane">
+                            <div  class="content-img">
+                                <img class="plane imgs" src="asset/image/Group 51.png" alt="">
+                            </div>
+                            <h5>Best Flights</h5>
+                            <p>Engrossed listening. Park gate sell they west hard for the.</p>
+                        </div>
+                        <div class="img-decor d-none d-lg-block">
+                            <img src="asset/image/decor/Rectangle 157.png" alt="" >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="text-center d-flex flex-column justify-content-center align-items-center">
+                        <div  class="content-img">
+                            <img src="asset/image/Group 50.png" alt="" class="imgs">
+                        </div>
+                        <h5>Local Events</h5>
+                        <p>Barton vanity itself do in it. Preferd to men it engrossed listening. </p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                     <div class="text-center d-flex flex-column justify-content-center align-items-center">
+                        <div  class="content-img">
+                            <img src="asset/image/Group 49.png" alt="" class="imgs">
+                        </div>
+                        <h5>Customization</h5>
+                        <p>We deliver outsourced aviation services for military customers</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section> 
+
+    <!-- ----------القسم الثالث----- -->
+        <section id="section-three">
+        <div class="container">
+            <div class="title text-center">
+                <p>Top Selling</p>
+                <h2><b>Top Destinations</b></h2>
+            </div>
+
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 mb-md-4 mb-lg-0">
+                    <div class="total-card">
+                        <div class="content-img">
+                          <img src="asset/image/32e1459ae49e57046b9c9bf320fe245919168bb0.png" alt="">
+                        </div>
+
+                        <div class="body">
+                            <div class="city-cost">
+                                <p>Rome, Italty</p>
+                                <p>$5,42k</p>
+                            </div>
+
+                            <div class="count-day">
+                                <img src="asset/image/Vector (1).png" alt="">
+                                <p>10 Days Trip</p>
+                            </div>
+
+                        </div>
+                      
+                    </div>
+                </div>
+
+                 <div class="col-12 col-md-6 col-lg-4">
+                    <div class="total-card">
+                        <div class="content-img">
+                            <img src="asset/image/599d5437ff6f71a7522170940c3ac66332ac8d2f.jpg" alt="">
+                        </div>
+
+                        <div class="body">
+                            <div class="city-cost">
+                                <p>Rome, Italty</p>
+                                <p>$5,42k</p>
+                            </div>
+
+                            <div class="count-day">
+                                <img src="asset/image/Vector (1).png" alt="">
+                                <p>10 Days Trip</p>
+                            </div>
+
+                        </div>
+                      
+                    </div>
+                </div>
+
+                 <div class="col-12 col-md-6 col-lg-4">
+                    <div class="total-card">
+                        <div class="content-img">
+                            <img src="asset/image/1119f8e879b2e4cb46bd33155639a62530f9a579.png" alt="">
+                        </div>
+
+                        <div class="body">
+                            <div class="city-cost">
+                                <p>Rome, Italty</p>
+                                <p>$5,42k</p>
+                            </div>
+
+                            <div class="count-day">
+                                <img src="asset/image/Vector (1).png" alt="">
+                                <p>10 Days Trip</p>
+                            </div>
+
+                        </div>
+                      
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="decor d-none d-lg-block">
+            <img src="asset/image/decor/Decore.png" alt="">
+        </div>
+    </section> 
+
+    <!-- ------القسم الرابع-------- -->
+      <section id="section-four">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 ">
+                    <div>
+                        <p>Easy and Fast</p>
+                        <h2 class="mb-5"><b>Book your next trip <br> in 3 easy steps</b></h2>
+                        <div class="step-list">
+                            <div class="step-item">
+                                <img src="asset/image/Group 7.png" alt="">
+                                <div class="step-text">
+                                    <h5>Choose Destination</h5>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus. </p>
+                                </div>
+                            </div>
+
+                             <div class="step-item">
+                                <img src="asset/image/Group 12.png" alt="">
+                                <div class="step-text">
+                                    <h5>Make Payment</h5>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus. </p>
+                                </div>
+                            </div>
+
+                             <div class="step-item">
+                                <img src="asset/image/Group 11.png" alt="">
+                                <div class="step-text">
+                                    <h5>Reach Airport on Selected Date</h5>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus. </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 ">
+                    <div class="d-flex justify-content-start justify-content-md-end mt-4 mt-md-0">
+                        <div class="total-card position-relative">
+                            <img src="asset/image/bdc4e9e798bb7e15ae87fe31c13c5b3cc6d31461.jpg" alt="">
+                            <h6>Trip To Greece</h6>
+                            <p>14-29 June | by Robbin joseph</p>
+                            <div class="icon d-flex gap-2 mb-2">
+                                <img src="asset/image/LEAF.png" alt="">
+                                <img src="asset/image/map icon.png" alt="">
+                                <img src="asset/image/send.png" alt="">
+                            </div>
+
+                            <div class="count-peopl d-flex justify-content-between">
+                                <div class="count d-flex align-items-center gap-2">
+                                 <img src="asset/image/building 1.png" alt="">
+                                 <p>24 people going</p>
+                                </div>
+
+                                <div class="fav">
+                                    <i class="fa-solid fa-heart"></i>
+                                </div> 
+                            </div>
+
+                            <div class="card-floating">
+                                <div class="header-card-floating">
+                                    <img src="asset/image/Mask Group.png" alt="">
+                                    <div class="text-floating">
+                                        <p class="mb-0">ongoing</p>
+                                        <h6>Trip to more</h6>
+                                        <p><span>40%</span> completed</p>
+                                        <div class="progress" role="progressbar" aria-label="Example with label" aria-valuenow="40" aria-valuemin="0"
+                                            aria-valuemax="100">
+                                            <div class="progress-bar" style="width: 40%">40%</div>
+                                        </div>
+                                    </div>
+                                </div>
+                             
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section> 
+
+     <!-- -------القسم الخامس------ -->
+      <div id="section-five">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12">
+                    <div class="title text-center text-lg-start">
+                        <p>Testimonials</p>
+                        <h2><b>What people say <br>about Us.</b></h2>
+                    </div>
+                    <div class="pagination"></div>
+
+                </div>
+
+                <div class="col-lg-6 col-md-12 position-relative">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="slide-card">
+                                    <p>“On the Windows talking painted pasture yet its express parties use. 
+                                        Sure last upon he same as knew next. Of believed or diverted no.”
+                                    </p>
+                                    <h6>Mike taylor</h6>
+                                    <p>Lahore, Pakistan</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide"> 
+                                <div class="slide-card">
+                                    <p>“On the Windows talking painted pasture yet its express parties use. 
+                                        Sure last upon he same as knew next. Of believed or diverted no.”
+                                    </p>
+                                    <h6>Mike taylor</h6>
+                                    <p>Lahore, Pakistan</p>
+                                </div>
+                            </div>
+
+                              <div class="swiper-slide"> 
+                                <div class="slide-card">
+                                    <p>“On the Windows talking painted pasture yet its express parties use. 
+                                        Sure last upon he same as knew next. Of believed or diverted no.”
+                                    </p>
+                                    <h6>Mike taylor</h6>
+                                    <p>Lahore, Pakistan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+
+                    <img src="asset/image/e80fe77cf12d2a9344e78260608e66ef5c8f6e9a.png" alt="">
+                
+                </div>
+                
+                
+                </div>
+                </div>
+
+      </div>  
+
+      <!-- ---------القسم السادس------- -->
+       <section id="section-six">
+        <div class="container">
+            <div class="row align-items-center  justify-content-between">
+                <div class="col-lg-2 col-6">
+                    <div class="d-flex justify-content-center ">
+                        <img src="asset/image/5be7b30f1023e0bec0dfa8fb71138b45f6a9580f.png" alt="">
+
+                    </div>
+                </div >
+                <div class="col-lg-2 col-6">
+                    <div class="d-flex justify-content-center">
+                        <img src="asset/image/3e44cc82c69df7b9e4b510c71fff0a209463d571.png" alt="">
+
+                    </div>
+                </div>
+                <div class="col-lg-2  col-6">
+                    <div class="img-three d-flex justify-content-center ">
+                        <img src="asset/image/97bc1b6aa953956f53f6c2781b82f9950a4609b9.png" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-2  col-6">
+                    <div class="d-flex justify-content-center">
+                        <img src="asset/image/93eab2e4591129a0da8f52c9f1a7d572f9687906.png" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-2  col-6">
+                    <div class="d-flex justify-content-center">
+                        <img src="asset/image/4f2465dafa9cf98505aee683a11cee00c358c509.png" alt="">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+       </section> 
+
+       <!-- ------------القسم السابع------- -->
+         <div id="section-seven">
+            <div class="container">
+                <div class="content-seven position-relative text-center">
+                    <img src="asset/image/Group 77.png" alt="">
+                    <h2>Subscribe to get information, latest news and other<br>interesting offers about Jadoo</h2>
+                    <form>
+                        <div class="mb-3 form d-flex justify-content-center">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button type="button" class="btn btn-success">Subscribe</button>
+                
+                        </div>
+                    </form>
+                
+                </div>
+             
+            </div>
+        </div> 
+
+        <!-- ----------القسم الثامن------ -->
+          <footer>
+            <div class="container">
+                <div class="row justify-content-md-between">
+                    <div class="col-6 col-md-3 col-lg-3">
+                        <div class="col1">
+                            <img src="asset/image/Jadoo.png" alt="">
+                            <p>Book your trip in minute, get full Control for much longer.</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2 col-lg-2">
+                        <div class="company">
+                            <h5>Company</h5>
+                            <ul>
+                                <li>
+                                    <a href="#">About</a>
+                                </li>
+
+                                 <li>
+                                    <a href="#">Careers</a>
+                                </li>
+
+                                 <li>
+                                    <a href="#">Mobile</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2 col-lg-2">
+                          <div>
+                            <h5>Contact</h5>
+                            <ul>
+                                <li>
+                                    <a href="#">Help/FAQ</a>                               
+                                </li>
+
+                                <li>
+                                    <a href="#">press</a>                               
+                                </li>
+                                
+                                <li>
+                                    <a href="#">Affilates</a>                               
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2 col-lg-2">
+                         <div class="more">
+                            <h5>More</h5>
+                            <ul>
+                                <li>
+                                    <a href="#">Airlinefees</a>
+                                </li>
+
+                                <li>
+                                    <a href="#">Airline</a>
+                                </li>
+
+                                 <li>
+                                    <a href="#">Low fare tips</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-3 mt-3 mt-md-0">
+                        <div class="social">
+                            <img src="asset/image/Social (3).png" alt="">
+                            <img src="asset/image/Social (1).png" alt="">
+                            <img src="asset/image/Social (2).png" alt="">
+                        </div>
+                        <p style="color:#5E6282" class="mb-4">Discover our app</p>
+                        <div class="links">
+                            <a href=""><img src="asset/image/Google Play.png" alt=""></a>
+                            <a href=""><img src="asset/image/Play Store.png" alt=""></a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom text-center mt-5">
+                    <p>All rights reserved@jadoo.co</p>
+                </div>
+            </div>
+
+        </footer> 
+    <!-- -------botstrap------- -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+    </script>
+
+    <!-- ---------fontawsome-------- -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js" integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ==" 
+     crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      pagination: {
+        el: ".pagination",
+        clickable:true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+  <script>
+
+    let button = document.getElementById('button-mood');
+        button.addEventListener('click' , function(){
+        let checklocal = localStorage.getItem("mood");
+        if(checklocal !== 'dark'){
+            localStorage.setItem('mood' , 'dark');
+            document.body.classList.add('dark');
+            button.innerHTML = '<i class="fas fa-sun"></i>'
+        }
+
+        else{
+            localStorage.removeItem('mood' , 'dark');
+            document.body.classList.remove('dark');
+            button.innerHTML = '<i class="fas fa-moon"></i>'
+        }
+
+    
+
+    })
+
+    let moody = localStorage.getItem('mood');
+    if(moody == 'dark'){
+        document.body.classList.add('dark');
+        button.innerHTML = '<i class="fas fa-sun"></i>'
+
+    }
+
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
